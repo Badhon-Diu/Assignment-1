@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="https://i.postimg.cc/nMkkFNJt/1763572452.png" alt="1763572452" border="0" />
+</div>
+
+
+
 # TypeScript Blog Posts
 
 ## 1. Interface vs Type in TypeScript
