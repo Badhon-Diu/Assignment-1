@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://i.postimg.cc/nMkkFNJt/1763572452.png" alt="1763572452" border="0" />
+  <img src="https://i.postimg.cc/nMkkFNJt/1763572452.png" alt="1763572452" border="0" width="600" />
 </div>
-
 
 
 # TypeScript Blog Posts
